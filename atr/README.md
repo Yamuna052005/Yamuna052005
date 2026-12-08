@@ -1,7 +1,13 @@
-
-# Profile Artwork
-
-This folder contains the banner images used in my GitHub profile README.
-
-- `header-light.png` – Banner displayed in light mode.
-- `header-dark.png` – Banner displayed in dark mode.
+<div align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="art/header-dark.png"
+    >
+    <img
+      src="art/header-light.png"
+      alt="Palepogu Yamuna"
+      width="100%"
+    >
+  </picture>
+</div>
