@@ -135,18 +135,6 @@ Building practical applications, exploring new technologies, and continuously im
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Yamuna052005&show_icons=true&theme=transparent&hide_border=true" height="165" alt="GitHub Statistics"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yamuna052005&layout=compact&theme=transparent&hide_border=true" height="165" alt="Most Used Languages"/>
-
-<img src="https://streak-stats.demolab.com?user=Yamuna052005&theme=transparent&hide_border=true" alt="GitHub Streak Statistics"/>
-
-</div>
-
 ---
 
 ## 🤝 Connect With Me
